@@ -1,0 +1,23 @@
+.question {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.option {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.option.selected {
+  border-color: #4b7bec;
+  box-shadow: 0 6px 18px rgba(75, 124, 236, 0.12);
+}

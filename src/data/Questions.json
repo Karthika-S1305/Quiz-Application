@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "What is React?",
+    "options": [
+      "A library for building UIs",
+      "A database",
+      "A programming language",
+      "A CSS framework"
+    ],
+    "answer": "A library for building UIs"
+  },
+  {
+    "id": 2,
+    "question": "Which hook lets you add state to a functional component?",
+    "options": ["useEffect", "useRef", "useState", "useMemo"],
+    "answer": "useState"
+  },
+  {
+    "id": 3,
+    "question": "What is the purpose of React Router?",
+    "options": ["State management", "Routing", "Styling", "Testing"],
+    "answer": "Routing"
+  },
+  {
+    "id": 4,
+    "question": "Which prop passes data from parent to child?",
+    "options": ["state", "props", "context", "dispatch"],
+    "answer": "props"
+  },
+  {
+    "id": 5,
+    "question": "Which hook is equivalent to componentDidMount?",
+    "options": [
+      "useState",
+      "useEffect with empty dependencies",
+      "useContext",
+      "useLayoutEffect"
+    ],
+    "answer": "useEffect with empty dependencies"
+  }
+]
